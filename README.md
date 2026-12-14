@@ -4,7 +4,7 @@
 교내 신문부 자율동아리 **광양월보** 온라인 웹진의 기사 발행 및 팝업 관리 가이드입니다.  
 모든 콘텐츠는 별도 서버 작업 없이 **`articles.js`** 파일과 **`images/`** 폴더만 수정하여 배포합니다.
 
-* **웹사이트 주소:** `https://gwangyang.n-e.kr` (기본 주소: `https://logeum.github.io`)
+* **웹사이트 주소:** `https://gwangyang-news.github.io
 * **파일 구조:**
   * `index.html` — 웹사이트 레이아웃 및 기능 코드 *(디자인 수정 시에만 편집)*
   * `articles.js` — **기사 본문 및 안내 팝업 데이터 *(일상 운영 시 수정)***
