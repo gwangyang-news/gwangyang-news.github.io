@@ -488,8 +488,47 @@
   <footer>
     <div class="footer-inner">
       <div class="footer-title">광양월보 (廣陽月報)</div>
-      <div>발행처 : 신문부 자율동아리 | 부장 : 황윤규</div>
-      <div>본 사이트의 모든 기사와 사진의 저작권은 광양월보 편집부에 있습니다.</div>
+      <div>발행처 : 광양고등학교 신문부 추진위원회</div>
+      <div>본 사이트의 모든 글과 사진은 '광양고등학교' 소속원에 한하여 제공되고 있으며 이에 대한 저작권은 본 발행처에 있습니다.</div>
+      <!-- 1. 외부 폼(구글 폼 등) 이동 버튼 직전 안내 영역 -->
+<div class="privacy-notice">
+  <p>
+    제보·신청 시 외부 서비스(Google Forms)로 이동하며, 입력하신 정보는 기사 작성 및 확인 목적으로만 수집·이용됩니다.
+    <button type="button" id="openPrivacyBtn" class="link-btn"><strong>개인정보 처리방침 보기</strong></button>
+  </p>
+  <a href="구글폼_링크" target="_blank" rel="noopener noreferrer">제보하러 가기</a>
+</div>
+
+<!-- 2. 페이지 최하단 푸터(Footer) -->
+<footer>
+  <p>© 2026 교내 웹진 | <button type="button" id="footerPrivacyBtn" class="link-btn"><strong>개인정보 처리방침</strong></button></p>
+</footer>
+
+<!-- 3. 페이지 내 팝업 모달 (HTML 네이티브 dialog 태그) -->
+<dialog id="privacyModal" style="max-width: 500px; border: 1px solid #ccc; border-radius: 8px; padding: 20px;">
+  <h3>개인정보 처리방침</h3>
+  <div style="max-height: 60vh; overflow-y: auto; font-size: 14px; line-height: 1.6;">
+    <p><strong>1. 수집 항목 및 목적:</strong> 학번, 이름, 연락처 (기사 제보 확인 및 인터뷰 연락 목적)</p>
+    <p><strong>2. 보유 및 이용 기간:</strong> 목적 달성 후 즉시 파기 (최대 1년)</p>
+    <p><strong>3. 개인정보 처리위탁 및 국외 이전:</strong> 설문·제보 접수를 위해 Google LLC(미국)의 Google Forms 서비스를 이용합니다.</p>
+    <p><strong>4. 동의를 거부할 권리:</strong> 이용자는 개인정보 수집에 동의하지 않을 권리가 있으며, 거부 시 제보 및 신청이 제한됩니다.</p>
+  </div>
+  <div style="text-align: right; margin-top: 15px;">
+    <button type="button" id="closePrivacyBtn">닫기</button>
+  </div>
+</dialog>
+
+<script>
+  const modal = document.getElementById('privacyModal');
+  document.getElementById('openPrivacyBtn').addEventListener('click', () => modal.showModal());
+  document.getElementById('footerPrivacyBtn').addEventListener('click', () => modal.showModal());
+  document.getElementById('closePrivacyBtn').addEventListener('click', () => modal.close());
+  
+  // 모달 바깥 배경 클릭 시 닫기
+  modal.addEventListener('click', (e) => {
+    if (e.target === modal) modal.close();
+  });
+</script>
       <div>연락처 : gwangyang@proton.me</div>
     </div>
     </footer>
