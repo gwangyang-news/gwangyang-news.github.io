@@ -498,7 +498,7 @@
 
 <!-- 2. 페이지 최하단 푸터(Footer) -->
   <div></div>
-  <p>© 2026 광양월보 | <button type="button" id="footerPrivacyBtn" class="link-btn"><strong>개인정보 처리방침</strong></button></p>
+  <p>© 2026 광양월보 | <button type="button" id="openPrivacyBtn" class="link-btn"><strong>개인정보 처리방침</strong></button></p>
 </footer>
 
 <!-- 3. 페이지 내 팝업 모달 (HTML 네이티브 dialog 태그) -->
@@ -518,7 +518,6 @@
 <script>
   const modal = document.getElementById('privacyModal');
   document.getElementById('openPrivacyBtn').addEventListener('click', () => modal.showModal());
-  document.getElementById('footerPrivacyBtn').addEventListener('click', () => modal.showModal());
   document.getElementById('closePrivacyBtn').addEventListener('click', () => modal.close());
   
   // 모달 바깥 배경 클릭 시 닫기
