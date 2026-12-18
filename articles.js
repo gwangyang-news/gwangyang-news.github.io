@@ -5,13 +5,6 @@ var POPUP = {
   linkText: "기사·칼럼 투고하기",
   linkUrl: "https://forms.gle/여기에_구글폼_또는_네이버폼_주소" // 버튼이 필요 없으면 ""로 비움
 };
-var POPUP = {
-  enabled: true, // 팝업을 끄려면 false로 변경
-  title: "테스트 중",
-  content: "현재 기사는 모드 테스트 용 가짜입니다",
-  linkText: "",
-  linkUrl: "" // 버튼이 필요 없으면 ""로 비움
-};
 
 var ARTICLES = [
   {
