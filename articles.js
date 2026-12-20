@@ -4,8 +4,9 @@ var POPUP = {
   content: "교내 현안에 대한 의견, 기고문, 자유 칼럼을 상시 모집합니다.\n채택된 원고는 편집부 검토 후 웹진에 게재됩니다.",
   linkText: "기사·칼럼 투고하기",
   linkUrl: "https://docs.google.com/forms/d/e/1FAIpQLSc1tnhS6rpy41fJzFB9vSwDRc_tXCMN0tmkAOtpAA5r-VdALg/viewform};
+    
 var ARTICLES = [
-  {
+  
     id: 2,
     top: false,
     sub: true,
